@@ -1,0 +1,1 @@
+Put challenge3_train.csv and challenge3_test.csv in this folder (they are git-ignored; copy them from the course page).

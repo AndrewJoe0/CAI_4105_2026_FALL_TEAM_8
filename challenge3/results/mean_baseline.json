@@ -1,0 +1,137 @@
+{
+  "model": "Mean Baseline",
+  "best_params": {
+    "strategy": "user_item",
+    "shrinkage": 5
+  },
+  "n_settings": 24,
+  "baseline": {
+    "val_rmse_mean": 0.9984536592768057,
+    "val_rmse_std": 0.03479905109419416,
+    "train_rmse_mean": 0.9987467712950527,
+    "val_rmse_folds": [
+      1.0106785536899894,
+      0.9882339044983227,
+      0.9511925993778079,
+      0.9952712779271121,
+      1.046891960890797
+    ],
+    "oof_rmse": 0.9989386812456954
+  },
+  "tuned": {
+    "val_rmse_mean": 0.9012016191680322,
+    "val_rmse_std": 0.025279221328269146,
+    "train_rmse_mean": 0.8527547242709413,
+    "val_rmse_folds": [
+      0.8943128463366029,
+      0.9020419374932197,
+      0.8678161272676711,
+      0.9033702923993235,
+      0.9384668923433437
+    ],
+    "oof_rmse": 0.9014852131986713
+  },
+  "grid_top10": [
+    {
+      "params": {
+        "strategy": "user_item",
+        "shrinkage": 5
+      },
+      "val_rmse_mean": 0.9012016191680322,
+      "val_rmse_std": 0.025279221328269146,
+      "train_rmse_mean": 0.8527547242709413
+    },
+    {
+      "params": {
+        "strategy": "user_item",
+        "shrinkage": 10
+      },
+      "val_rmse_mean": 0.9015295920772806,
+      "val_rmse_std": 0.02690512475808899,
+      "train_rmse_mean": 0.8587808067795584
+    },
+    {
+      "params": {
+        "strategy": "user_item",
+        "shrinkage": 3
+      },
+      "val_rmse_mean": 0.9025408666103761,
+      "val_rmse_std": 0.024444525036429916,
+      "train_rmse_mean": 0.8513832432523987
+    },
+    {
+      "params": {
+        "strategy": "user_item",
+        "shrinkage": 1
+      },
+      "val_rmse_mean": 0.9052322076749133,
+      "val_rmse_std": 0.023501719447843003,
+      "train_rmse_mean": 0.8511121844117602
+    },
+    {
+      "params": {
+        "strategy": "user_item",
+        "shrinkage": 0
+      },
+      "val_rmse_mean": 0.9072856767222988,
+      "val_rmse_std": 0.022938777820420433,
+      "train_rmse_mean": 0.8515444014940909
+    },
+    {
+      "params": {
+        "strategy": "user_item",
+        "shrinkage": 20
+      },
+      "val_rmse_mean": 0.9084051616404883,
+      "val_rmse_std": 0.02894252729081602,
+      "train_rmse_mean": 0.8737638856668898
+    },
+    {
+      "params": {
+        "strategy": "item",
+        "shrinkage": 5
+      },
+      "val_rmse_mean": 0.9440973693475044,
+      "val_rmse_std": 0.032981408473824594,
+      "train_rmse_mean": 0.9203292890744686
+    },
+    {
+      "params": {
+        "strategy": "item",
+        "shrinkage": 3
+      },
+      "val_rmse_mean": 0.9445602816883547,
+      "val_rmse_std": 0.03280837014831594,
+      "train_rmse_mean": 0.9192251017447871
+    },
+    {
+      "params": {
+        "strategy": "item",
+        "shrinkage": 10
+      },
+      "val_rmse_mean": 0.9446802479133678,
+      "val_rmse_std": 0.03333792928786176,
+      "train_rmse_mean": 0.9240370218091447
+    },
+    {
+      "params": {
+        "strategy": "item",
+        "shrinkage": 1
+      },
+      "val_rmse_mean": 0.9457098369512267,
+      "val_rmse_std": 0.03261759628626733,
+      "train_rmse_mean": 0.9185532981938245
+    }
+  ],
+  "grid_worst": {
+    "params": {
+      "strategy": "global",
+      "shrinkage": 20
+    },
+    "val_rmse_mean": 0.9984536592768057,
+    "val_rmse_std": 0.03479905109419416,
+    "train_rmse_mean": 0.9987467712950527
+  },
+  "note": "Mean-based baseline (required).",
+  "seconds": 0.2
+}

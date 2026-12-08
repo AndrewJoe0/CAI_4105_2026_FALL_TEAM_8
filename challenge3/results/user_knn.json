@@ -1,0 +1,149 @@
+{
+  "model": "User KNN",
+  "best_params": {
+    "k": 80,
+    "similarity": "raw_cosine",
+    "shrinkage": 0
+  },
+  "n_settings": 90,
+  "baseline": {
+    "val_rmse_mean": 0.9141421427794736,
+    "val_rmse_std": 0.02774410358534326,
+    "train_rmse_mean": 0.5410214974442787,
+    "val_rmse_folds": [
+      0.9047516093448675,
+      0.9278662431559105,
+      0.8753254437227589,
+      0.9126603442914839,
+      0.9501070733823469
+    ],
+    "oof_rmse": 0.9144788928304747
+  },
+  "tuned": {
+    "val_rmse_mean": 0.8990299260057768,
+    "val_rmse_std": 0.025813032487541913,
+    "train_rmse_mean": 0.8721372309284516,
+    "val_rmse_folds": [
+      0.8905605373575034,
+      0.9038979304511979,
+      0.8644312815799451,
+      0.9001976331103061,
+      0.936062247529931
+    ],
+    "oof_rmse": 0.8993263356373563
+  },
+  "grid_top10": [
+    {
+      "params": {
+        "k": 80,
+        "similarity": "raw_cosine",
+        "shrinkage": 0
+      },
+      "val_rmse_mean": 0.8990299260057768,
+      "val_rmse_std": 0.025813032487541913,
+      "train_rmse_mean": 0.8721372309284516
+    },
+    {
+      "params": {
+        "k": 120,
+        "similarity": "raw_cosine",
+        "shrinkage": 0
+      },
+      "val_rmse_mean": 0.8990299260057768,
+      "val_rmse_std": 0.025813032487541913,
+      "train_rmse_mean": 0.8721372309284516
+    },
+    {
+      "params": {
+        "k": 199,
+        "similarity": "raw_cosine",
+        "shrinkage": 0
+      },
+      "val_rmse_mean": 0.8990299260057768,
+      "val_rmse_std": 0.025813032487541913,
+      "train_rmse_mean": 0.8721372309284516
+    },
+    {
+      "params": {
+        "k": 50,
+        "similarity": "raw_cosine",
+        "shrinkage": 0
+      },
+      "val_rmse_mean": 0.8990661712903855,
+      "val_rmse_std": 0.025850375920125783,
+      "train_rmse_mean": 0.8717277628656805
+    },
+    {
+      "params": {
+        "k": 80,
+        "similarity": "raw_cosine",
+        "shrinkage": 10
+      },
+      "val_rmse_mean": 0.9003723318505177,
+      "val_rmse_std": 0.026256078727082622,
+      "train_rmse_mean": 0.8730344976693729
+    },
+    {
+      "params": {
+        "k": 120,
+        "similarity": "raw_cosine",
+        "shrinkage": 10
+      },
+      "val_rmse_mean": 0.9003723318505177,
+      "val_rmse_std": 0.026256078727082622,
+      "train_rmse_mean": 0.8730344976693729
+    },
+    {
+      "params": {
+        "k": 199,
+        "similarity": "raw_cosine",
+        "shrinkage": 10
+      },
+      "val_rmse_mean": 0.9003723318505177,
+      "val_rmse_std": 0.026256078727082622,
+      "train_rmse_mean": 0.8730344976693729
+    },
+    {
+      "params": {
+        "k": 50,
+        "similarity": "raw_cosine",
+        "shrinkage": 10
+      },
+      "val_rmse_mean": 0.9003773007361892,
+      "val_rmse_std": 0.02626110366968633,
+      "train_rmse_mean": 0.8730080393691753
+    },
+    {
+      "params": {
+        "k": 80,
+        "similarity": "raw_cosine",
+        "shrinkage": 25
+      },
+      "val_rmse_mean": 0.9011000044828261,
+      "val_rmse_std": 0.02623873178881773,
+      "train_rmse_mean": 0.8735447171355226
+    },
+    {
+      "params": {
+        "k": 120,
+        "similarity": "raw_cosine",
+        "shrinkage": 25
+      },
+      "val_rmse_mean": 0.9011000044828261,
+      "val_rmse_std": 0.02623873178881773,
+      "train_rmse_mean": 0.8735447171355226
+    }
+  ],
+  "grid_worst": {
+    "params": {
+      "k": 10,
+      "similarity": "cosine",
+      "shrinkage": 0
+    },
+    "val_rmse_mean": 0.9282404940527036,
+    "val_rmse_std": 0.024645683787486588,
+    "train_rmse_mean": 0.5130543227057165
+  },
+  "note": "User-based CF (required).",
+  "seconds": 22.3
+}
