@@ -145,5 +145,5 @@
     "train_rmse_mean": 0.49064572878041046
   },
   "note": "Item-based CF (required).",
-  "seconds": 21.2
+  "seconds": 85.1
 }
