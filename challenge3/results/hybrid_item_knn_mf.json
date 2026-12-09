@@ -1,0 +1,149 @@
+{
+  "model": "Hybrid Item KNN MF",
+  "best_params": {
+    "weight": 0.75,
+    "n_factors": 20,
+    "reg": 0.1
+  },
+  "n_settings": 30,
+  "baseline": {
+    "val_rmse_mean": 0.9028531360988987,
+    "val_rmse_std": 0.026412821869340634,
+    "train_rmse_mean": 0.6626519878212835,
+    "val_rmse_folds": [
+      0.8920334093838518,
+      0.8903365187044616,
+      0.8738058247085011,
+      0.9167761729865918,
+      0.9413137547110878
+    ],
+    "oof_rmse": 0.9031621643375556
+  },
+  "tuned": {
+    "val_rmse_mean": 0.892530894582958,
+    "val_rmse_std": 0.022866240248476423,
+    "train_rmse_mean": 0.7441720246308186,
+    "val_rmse_folds": [
+      0.8881180997510693,
+      0.888637161981321,
+      0.8618555406926998,
+      0.8986791408291891,
+      0.9253645296605107
+    ],
+    "oof_rmse": 0.8927651929480316
+  },
+  "grid_top10": [
+    {
+      "params": {
+        "weight": 0.75,
+        "n_factors": 20,
+        "reg": 0.1
+      },
+      "val_rmse_mean": 0.892530894582958,
+      "val_rmse_std": 0.022866240248476423,
+      "train_rmse_mean": 0.7441720246308186
+    },
+    {
+      "params": {
+        "weight": 0.6,
+        "n_factors": 20,
+        "reg": 0.1
+      },
+      "val_rmse_mean": 0.8927836666868121,
+      "val_rmse_std": 0.023304565800680518,
+      "train_rmse_mean": 0.6705808289291261
+    },
+    {
+      "params": {
+        "weight": 0.5,
+        "n_factors": 20,
+        "reg": 0.1
+      },
+      "val_rmse_mean": 0.8945527006637434,
+      "val_rmse_std": 0.023499588921837997,
+      "train_rmse_mean": 0.6223592597042947
+    },
+    {
+      "params": {
+        "weight": 0.75,
+        "n_factors": 10,
+        "reg": 0.1
+      },
+      "val_rmse_mean": 0.894870175135716,
+      "val_rmse_std": 0.024335035429726624,
+      "train_rmse_mean": 0.7628916046209899
+    },
+    {
+      "params": {
+        "weight": 0.4,
+        "n_factors": 20,
+        "reg": 0.3
+      },
+      "val_rmse_mean": 0.8950732318997281,
+      "val_rmse_std": 0.024207917096410677,
+      "train_rmse_mean": 0.8449020359362851
+    },
+    {
+      "params": {
+        "weight": 0.25,
+        "n_factors": 20,
+        "reg": 0.3
+      },
+      "val_rmse_mean": 0.8951943718215112,
+      "val_rmse_std": 0.02479777119596016,
+      "train_rmse_mean": 0.8397485414094964
+    },
+    {
+      "params": {
+        "weight": 0.5,
+        "n_factors": 20,
+        "reg": 0.3
+      },
+      "val_rmse_mean": 0.8952101066855533,
+      "val_rmse_std": 0.023810126715919915,
+      "train_rmse_mean": 0.8485486065125011
+    },
+    {
+      "params": {
+        "weight": 0.4,
+        "n_factors": 10,
+        "reg": 0.3
+      },
+      "val_rmse_mean": 0.8953915835365299,
+      "val_rmse_std": 0.024065135634100683,
+      "train_rmse_mean": 0.8468669871724218
+    },
+    {
+      "params": {
+        "weight": 0.5,
+        "n_factors": 10,
+        "reg": 0.3
+      },
+      "val_rmse_mean": 0.8954744233187911,
+      "val_rmse_std": 0.023693541448553422,
+      "train_rmse_mean": 0.8501881097462387
+    },
+    {
+      "params": {
+        "weight": 0.6,
+        "n_factors": 20,
+        "reg": 0.3
+      },
+      "val_rmse_mean": 0.8955210002506411,
+      "val_rmse_std": 0.023408987033665857,
+      "train_rmse_mean": 0.8523613816608645
+    }
+  ],
+  "grid_worst": {
+    "params": {
+      "weight": 0.25,
+      "n_factors": 10,
+      "reg": 0.1
+    },
+    "val_rmse_mean": 0.9221517662712374,
+    "val_rmse_std": 0.027912544713559452,
+    "train_rmse_mean": 0.5717272069635558
+  },
+  "note": "Weighted ensemble of tuned Item KNN and Matrix Factorization.",
+  "seconds": 44.7
+}
