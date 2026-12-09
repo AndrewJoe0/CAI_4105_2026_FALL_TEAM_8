@@ -6,13 +6,20 @@ Usage:  python make_predictions.py            (reads results/final_model.json wr
 import json
 import pandas as pd
 from common import ROOT, load_train, load_test, RATING_MIN, RATING_MAX
-from recommenders import MeanBaseline, BiasBaseline, KNNCollaborativeFilter, MatrixFactorization
+from recommenders import MeanBaseline, BiasBaseline, KNNCollaborativeFilter, MatrixFactorization, AverageEnsemble
 
 CLASSES = {"MeanBaseline": MeanBaseline, "BiasBaseline": BiasBaseline,
            "KNNCollaborativeFilter": KNNCollaborativeFilter, "MatrixFactorization": MatrixFactorization}
 
+def build(spec):
+    """spec = {"class": name, "params": {...}} or {"class": "AverageEnsemble", "members": [specs]}"""
+    if spec["class"] == "AverageEnsemble":
+        return AverageEnsemble(models=[build(m) for m in spec["members"]])
+    return CLASSES[spec["class"]](**spec["params"])
+
+
 spec = json.loads((ROOT / "results" / "final_model.json").read_text())
-model = CLASSES[spec["class"]](**spec["params"]).fit(load_train())          # all 7,500 training ratings
+model = build(spec).fit(load_train())                                       # all 7,500 training ratings
 test = load_test()
 pred = model.predict(test)
 out = pd.DataFrame({"ID": test["ID"], "rating": pred})

@@ -243,3 +243,20 @@ class MatrixFactorization(Recommender):
         both = (u >= 0) & (i >= 0)
         pred[both] += np.einsum("nf,nf->n", self.P_[u[both]], self.Q_[i[both]])
         return pred
+
+
+# --------------------------------------------------------------------------------------
+# 5. Simple average of several recommenders (an ensemble)
+# --------------------------------------------------------------------------------------
+class AverageEnsemble(Recommender):
+    """Fits every member on the same training ratings and averages their predictions."""
+
+    def __init__(self, models=None):
+        self.models = models
+
+    def fit(self, ratings):
+        self.fitted_ = [m.fit(ratings) for m in self.models]
+        return self
+
+    def predict(self, pairs):
+        return np.mean([m.predict(pairs) for m in self.fitted_], axis=0)
