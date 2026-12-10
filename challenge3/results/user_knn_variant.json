@@ -1,0 +1,137 @@
+{
+  "model": "User KNN Variant",
+  "best_params": {
+    "k": 60,
+    "min_similarity": 0.9
+  },
+  "n_settings": 28,
+  "baseline": {
+    "val_rmse_mean": 0.8990283001417758,
+    "val_rmse_std": 0.02581011692387273,
+    "train_rmse_mean": 0.8721372309284516,
+    "val_rmse_folds": [
+      0.8905605373575034,
+      0.9038979304511979,
+      0.8644312815799451,
+      0.9001976331103061,
+      0.9360541182099269
+    ],
+    "oof_rmse": 0.8993246433654035
+  },
+  "tuned": {
+    "val_rmse_mean": 0.898179851662326,
+    "val_rmse_std": 0.02503043749299348,
+    "train_rmse_mean": 0.8322049088752884,
+    "val_rmse_folds": [
+      0.8895905261918436,
+      0.9029407529192199,
+      0.8648553560213138,
+      0.8993070025064874,
+      0.934205620672765
+    ],
+    "oof_rmse": 0.8984588271996833
+  },
+  "grid_top10": [
+    {
+      "params": {
+        "k": 60,
+        "min_similarity": 0.9
+      },
+      "val_rmse_mean": 0.898179851662326,
+      "val_rmse_std": 0.02503043749299348,
+      "train_rmse_mean": 0.8322049088752884
+    },
+    {
+      "params": {
+        "k": 80,
+        "min_similarity": 0.9
+      },
+      "val_rmse_mean": 0.898179851662326,
+      "val_rmse_std": 0.02503043749299348,
+      "train_rmse_mean": 0.8322049088752884
+    },
+    {
+      "params": {
+        "k": 100,
+        "min_similarity": 0.9
+      },
+      "val_rmse_mean": 0.898179851662326,
+      "val_rmse_std": 0.02503043749299348,
+      "train_rmse_mean": 0.8322049088752884
+    },
+    {
+      "params": {
+        "k": 40,
+        "min_similarity": 0.9
+      },
+      "val_rmse_mean": 0.898217951510883,
+      "val_rmse_std": 0.024970302750352547,
+      "train_rmse_mean": 0.8302275870699827
+    },
+    {
+      "params": {
+        "k": 40,
+        "min_similarity": 0.85
+      },
+      "val_rmse_mean": 0.8986900191586578,
+      "val_rmse_std": 0.025825724674162033,
+      "train_rmse_mean": 0.8546914062489371
+    },
+    {
+      "params": {
+        "k": 60,
+        "min_similarity": 0.85
+      },
+      "val_rmse_mean": 0.8987630955443402,
+      "val_rmse_std": 0.025965713898453376,
+      "train_rmse_mean": 0.8582764698767352
+    },
+    {
+      "params": {
+        "k": 80,
+        "min_similarity": 0.85
+      },
+      "val_rmse_mean": 0.8987630955443402,
+      "val_rmse_std": 0.025965713898453376,
+      "train_rmse_mean": 0.8582764698767352
+    },
+    {
+      "params": {
+        "k": 100,
+        "min_similarity": 0.85
+      },
+      "val_rmse_mean": 0.8987630955443402,
+      "val_rmse_std": 0.025965713898453376,
+      "train_rmse_mean": 0.8582764698767352
+    },
+    {
+      "params": {
+        "k": 40,
+        "min_similarity": 0.0
+      },
+      "val_rmse_mean": 0.8988346260027413,
+      "val_rmse_std": 0.025704357499013994,
+      "train_rmse_mean": 0.8669619333400259
+    },
+    {
+      "params": {
+        "k": 40,
+        "min_similarity": 0.25
+      },
+      "val_rmse_mean": 0.8988346260027413,
+      "val_rmse_std": 0.025704357499013994,
+      "train_rmse_mean": 0.8669619333400259
+    }
+  ],
+  "grid_worst": {
+    "params": {
+      "k": 100,
+      "min_similarity": 0.95
+    },
+    "val_rmse_mean": 0.9015936408232136,
+    "val_rmse_std": 0.02564224216433697,
+    "train_rmse_mean": 0.7487403289603286
+  },
+  "note": "User-based KNN with minimum similarity threshold tuning.",
+  "seconds": 14.8
+}
